@@ -1,0 +1,13 @@
+1 – Check Windows version and build
+Commands:
+Get-ComputerInfo | Select-Object WindowsVersion, OsBuildNumber
+
+
+2 – Check recently installed hotfixes
+Commands:
+Get-HotFix | Sort-Object InstalledOn -Descending | Select-Object -First 10
+
+
+3 – Check Windows Update service
+Commands:
+Get-Service -Name wuauserv

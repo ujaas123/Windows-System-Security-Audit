@@ -1,0 +1,13 @@
+1 – Check IP configuration
+Commands:
+ipconfig /all
+
+
+2 – Check network connections
+Commands:
+Get-NetTCPConnection | Select-Object LocalAddress, LocalPort, RemoteAddress, RemotePort, State
+
+
+3 – Check DNS configuration
+Commands:
+Get-DnsClientServerAddress

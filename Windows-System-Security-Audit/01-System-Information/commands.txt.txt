@@ -1,0 +1,13 @@
+1: Operating System Information
+Objective: Identify the Windows version, edition and build number.
+Commands:
+Get-ComputerInfo |
+Select-Object WindowsProductName, WindowsVersion, OsBuildNumber, OsArchitecture
+
+2: Computer and Hardware Information
+Commands:
+Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer, Model, Name, Domain, TotalPhysicalMemory
+
+3: Last Boot Time
+Commands:
+(Get-CimInstance Win32_OperatingSystem).LastBootUpTime

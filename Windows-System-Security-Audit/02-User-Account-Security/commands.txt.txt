@@ -1,0 +1,11 @@
+1 – Check local user accounts
+Commands:
+Get-LocalUser | Select-Object Name, Enabled, PasswordRequired, LastLogon
+
+2 – Check administrator accounts 
+Commands:
+Get-LocalGroupMember -Group "Administrators"
+
+3 – Check current logged-in user
+Commands:
+whoami

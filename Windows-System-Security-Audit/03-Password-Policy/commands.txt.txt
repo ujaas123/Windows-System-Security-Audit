@@ -1,0 +1,10 @@
+1 – Check password policy
+Commands:
+net accounts
+
+
+Command 2 – Check account lockout policy
+Commands:
+Get-LocalUser | Select-Object Name, PasswordRequired, PasswordExpires
+
+

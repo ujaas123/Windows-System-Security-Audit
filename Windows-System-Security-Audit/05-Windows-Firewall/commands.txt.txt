@@ -1,0 +1,12 @@
+1 – Check firewall profiles
+Get-NetFirewallProfile | Select-Object Name, Enabled, DefaultInboundAction, DefaultOutboundAction
+
+
+2 – Check active firewall rules
+Commands:
+Get-NetFirewallRule -Enabled True | Select-Object DisplayName, Direction, Action
+
+
+3 – Check firewall service
+Commands:
+Get-Service -Name mpssvc

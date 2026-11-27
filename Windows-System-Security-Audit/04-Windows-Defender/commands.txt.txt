@@ -1,0 +1,13 @@
+1 – Check Defender status
+Commands:
+Get-MpComputerStatus
+
+
+2 – Check real-time protection
+Commands:
+Get-MpPreference | Select-Object DisableRealtimeMonitoring, DisableBehaviorMonitoring, DisableIOAVProtection
+
+
+3 – Check antivirus threat detections
+Commands:
+Get-MpThreatDetection

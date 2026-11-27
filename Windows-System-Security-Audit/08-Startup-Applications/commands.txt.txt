@@ -1,0 +1,12 @@
+1 – Check startup applications
+Commands:
+Get-CimInstance Win32_StartupCommand | Select-Object Name, Command, Location, User
+
+2 – Check startup registry entries
+Commands:
+Get-ItemProperty "HKLM:\Software\Microsoft\Windows\CurrentVersion\Run"
+
+
+3 – Check scheduled tasks
+Commands:
+Get-ScheduledTask | Where-Object {$_.State -eq "Ready"} | Select-Object TaskName, TaskPath, State

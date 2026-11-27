@@ -1,0 +1,13 @@
+1 – List running processes
+Commands:
+Get-Process | Select-Object ProcessName, Id, CPU
+
+
+2 – Identify processes using network connections
+Commands:
+Get-NetTCPConnection -State Established | Select-Object LocalAddress, LocalPort, RemoteAddress, RemotePort, OwningProcess
+
+
+3 – Check processes running with elevated privileges
+Commands:
+Get-CimInstance Win32_Process | Select-Object ProcessId, Name, ExecutablePath
